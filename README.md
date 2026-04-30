@@ -1,0 +1,3 @@
+Custom Block-list Ads, </br>
+
+from a few databases and merged all into one file. You can use it in your AdGuard  DNS Block list database for Blocking Ads.
